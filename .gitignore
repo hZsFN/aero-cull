@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.whl
+
+# Local model weights & runtime caches
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.db
+*.db-shm
+*.db-wal
+
+# Photography RAW & sidecar files
+*.ARW
+*.arw
+*.CR2
+*.CR3
+*.NEF
+*.DNG
+*.xmp
+*.XMP
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
